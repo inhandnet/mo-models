@@ -67,15 +67,15 @@
       },
       "verification": "audited-latency",
       "latency": {
-        "mean_ms": 14.103,
-        "median_ms": 13.953,
-        "p95_ms": 14.62,
+        "mean_ms": 14.148,
+        "median_ms": 14.078,
+        "p95_ms": 14.38,
         "runs": 100,
         "warmup": 5,
         "onnxruntime": "1.23.0",
         "kernel": "6.12.35-vendor-k3-mo68a",
         "scope": "wall-clock synchronous session.run; excludes pre/post-processing and session creation",
-        "record": "benchmarks/results/mo68a-v105-tidl-11_02_17_00/kd-7060-c7x.json"
+        "record": "benchmarks/results/mo68a-v110-tidl-11_02_17_00/kd-7060-c7x.json"
       },
       "notes": "Compiled by InHand with TIDL 11_02_17_00 from the TI model-zoo source model; the TI pre-compiled artifact link is an upstream reference and was not re-tested on Mo68A."
     },
@@ -129,15 +129,15 @@
       },
       "verification": "audited-latency",
       "latency": {
-        "mean_ms": 8.456,
-        "median_ms": 8.244,
-        "p95_ms": 9.154,
+        "mean_ms": 8.216,
+        "median_ms": 8.208,
+        "p95_ms": 8.295,
         "runs": 100,
         "warmup": 5,
         "onnxruntime": "1.23.0",
         "kernel": "6.12.35-vendor-k3-mo68a",
         "scope": "wall-clock synchronous session.run; excludes pre/post-processing and session creation",
-        "record": "benchmarks/results/mo68a-v105-tidl-11_02_17_00/od-8020-c7x.json"
+        "record": "benchmarks/results/mo68a-v110-tidl-11_02_17_00/od-8020-c7x.json"
       },
       "notes": "Compiled by InHand with TIDL 11_02_17_00 from the TI model-zoo source model; the TI pre-compiled artifact link is an upstream reference and was not re-tested on Mo68A."
     },
@@ -191,15 +191,15 @@
       },
       "verification": "audited-latency",
       "latency": {
-        "mean_ms": 5.147,
-        "median_ms": 5.131,
-        "p95_ms": 5.23,
+        "mean_ms": 5.115,
+        "median_ms": 5.099,
+        "p95_ms": 5.182,
         "runs": 100,
         "warmup": 5,
         "onnxruntime": "1.23.0",
         "kernel": "6.12.35-vendor-k3-mo68a",
         "scope": "wall-clock synchronous session.run; excludes pre/post-processing and session creation",
-        "record": "benchmarks/results/mo68a-v105-tidl-11_02_17_00/od-8200-c7x.json"
+        "record": "benchmarks/results/mo68a-v110-tidl-11_02_17_00/od-8200-c7x.json"
       },
       "notes": "Compiled by InHand with TIDL 11_02_17_00 from the TI model-zoo source model; the TI pre-compiled artifact link is an upstream reference and was not re-tested on Mo68A."
     },
@@ -253,15 +253,15 @@
       },
       "verification": "audited-latency",
       "latency": {
-        "mean_ms": 13.358,
-        "median_ms": 13.236,
-        "p95_ms": 13.888,
+        "mean_ms": 13.298,
+        "median_ms": 13.181,
+        "p95_ms": 13.68,
         "runs": 100,
         "warmup": 5,
         "onnxruntime": "1.23.0",
         "kernel": "6.12.35-vendor-k3-mo68a",
         "scope": "wall-clock synchronous session.run; excludes pre/post-processing and session creation",
-        "record": "benchmarks/results/mo68a-v105-tidl-11_02_17_00/od-8220-c7x.json"
+        "record": "benchmarks/results/mo68a-v110-tidl-11_02_17_00/od-8220-c7x.json"
       },
       "notes": "Compiled by InHand with TIDL 11_02_17_00 from the TI model-zoo source model; the TI pre-compiled artifact link is an upstream reference and was not re-tested on Mo68A."
     },
@@ -313,15 +313,15 @@
       },
       "verification": "audited-latency",
       "latency": {
-        "mean_ms": 11.805,
-        "median_ms": 11.688,
-        "p95_ms": 12.086,
+        "mean_ms": 11.825,
+        "median_ms": 11.655,
+        "p95_ms": 12.225,
         "runs": 100,
         "warmup": 5,
         "onnxruntime": "1.23.0",
         "kernel": "6.12.35-vendor-k3-mo68a",
         "scope": "wall-clock synchronous session.run; excludes pre/post-processing and session creation",
-        "record": "benchmarks/results/mo68a-v105-tidl-11_02_17_00/od-8420-c7x.json"
+        "record": "benchmarks/results/mo68a-v110-tidl-11_02_17_00/od-8420-c7x.json"
       },
       "notes": "Compiled by InHand with TIDL 11_02_17_00 from the TI model-zoo source model; the TI pre-compiled artifact link is an upstream reference and was not re-tested on Mo68A."
     },
@@ -375,15 +375,15 @@
       },
       "verification": "audited-latency",
       "latency": {
-        "mean_ms": 17.141,
-        "median_ms": 16.886,
-        "p95_ms": 18.198,
+        "mean_ms": 17.478,
+        "median_ms": 17.247,
+        "p95_ms": 18.02,
         "runs": 100,
         "warmup": 5,
         "onnxruntime": "1.23.0",
         "kernel": "6.12.35-vendor-k3-mo68a",
         "scope": "wall-clock synchronous session.run; excludes pre/post-processing and session creation",
-        "record": "benchmarks/results/mo68a-v105-tidl-11_02_17_00/ss-7618-c7x.json"
+        "record": "benchmarks/results/mo68a-v110-tidl-11_02_17_00/ss-7618-c7x.json"
       },
       "notes": "Compiled by InHand with TIDL 11_02_17_00 from the TI model-zoo source model; the TI pre-compiled artifact link is an upstream reference and was not re-tested on Mo68A."
     },
@@ -435,15 +435,15 @@
       },
       "verification": "audited-latency",
       "latency": {
-        "mean_ms": 10.98,
-        "median_ms": 10.977,
-        "p95_ms": 11.038,
+        "mean_ms": 11.143,
+        "median_ms": 10.938,
+        "p95_ms": 11.649,
         "runs": 100,
         "warmup": 5,
         "onnxruntime": "1.23.0",
         "kernel": "6.12.35-vendor-k3-mo68a",
         "scope": "wall-clock synchronous session.run; excludes pre/post-processing and session creation",
-        "record": "benchmarks/results/mo68a-v105-tidl-11_02_17_00/ss-8610-c7x.json"
+        "record": "benchmarks/results/mo68a-v110-tidl-11_02_17_00/ss-8610-c7x.json"
       },
       "notes": "Compiled by InHand with TIDL 11_02_17_00 from the TI model-zoo source model; the TI pre-compiled artifact link is an upstream reference and was not re-tested on Mo68A."
     },
@@ -495,15 +495,15 @@
       },
       "verification": "audited-latency",
       "latency": {
-        "mean_ms": 9.944,
-        "median_ms": 9.652,
-        "p95_ms": 11.923,
+        "mean_ms": 9.614,
+        "median_ms": 9.604,
+        "p95_ms": 9.689,
         "runs": 100,
         "warmup": 5,
         "onnxruntime": "1.23.0",
         "kernel": "6.12.35-vendor-k3-mo68a",
         "scope": "wall-clock synchronous session.run; excludes pre/post-processing and session creation",
-        "record": "benchmarks/results/mo68a-v105-tidl-11_02_17_00/ss-8690-c7x.json"
+        "record": "benchmarks/results/mo68a-v110-tidl-11_02_17_00/ss-8690-c7x.json"
       },
       "notes": "Compiled by InHand with TIDL 11_02_17_00 from the TI model-zoo source model; the TI pre-compiled artifact link is an upstream reference and was not re-tested on Mo68A."
     },
