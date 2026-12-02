@@ -98,6 +98,12 @@ InHand Mo 系列单板计算机的 AI 模型清单、模型编译脚本与可复
 
 products/mo62a/models.json 和 products/mo62a/compat/compat.json 维护模型目录、来源、配套和实测证据；库存、教程、已审计时延和待托管状态保持区分。 developer 固定源码版本后统一校验和渲染，本仓库不部署文档网站。
 
+每个已上线产品有 `products/<目录>/models.json`（schema 3）和 `products/<目录>/compat/compat.json`（schema 2），对应 developer 目录契约 3。字段与厂商无关，任何平台的产品只需填数据即可接入：
+
+- 模型用 `toolchain_version` 注明编译所用的 AI 工具链版本，须与 mo-tools 的 `ai_toolchain.version` 一致。发布编译后模型时，`artifact.model_sha256` 为其校验和，已审计时延记录与它比对；否则与源模型比对。
+- 兼容基线（每个板卡和镜像一条）记录 `toolchain_version`、板上运行时 `runtime_version` 以及主机工具链 `host_toolchain`（`version`、`commit`，可选 `sdk_baseline`）。网站不展示的厂商栈信息（固件目录与固件包、厂商运行时与插件等）放在 `vendor_details`。
+- `ti_id` 等厂商模型库引用为可选字段，其他平台可以省略。
+
 Node 22 下运行 `node scripts/check-catalog.mjs` 和 `node --test tests/*.test.mjs`。validation/ 是 developer 已提交规则的固定副本，通过哈希核验，不手工编辑。集成预览在 developer 中运行 `npm run preview -- --source mo-models=/path/to/mo-models`。
 
 框架图由 developer/scripts/render-architecture.mjs 统一生成，修改公共架构后同步生成各仓库图。图中为职责边界；当前可用目录和验证范围以状态段及目录清单为准。

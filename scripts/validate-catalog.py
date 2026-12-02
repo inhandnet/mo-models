@@ -7,7 +7,7 @@ from pathlib import Path
 
 REPO = Path(__file__).resolve().parent.parent
 URL = re.compile(r'^https://[a-z0-9.-]+/[^\s]+$')
-REQUIRED = ('id', 'task', 'runtime', 'input', 'boards', 'images', 'tidl', 'source', 'artifact', 'verification')
+REQUIRED = ('id', 'task', 'runtime', 'input', 'boards', 'images', 'toolchain_version', 'source', 'artifact', 'verification')
 VERIFICATION = {'inventory', 'audited-latency', 'tutorial'}
 errors = []
 total = 0

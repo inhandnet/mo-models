@@ -1,5 +1,5 @@
 {
-  "schema_version": 2,
+  "schema_version": 3,
   "generated_from": {
     "image": "Mo 68A V1.0.6 /opt/model_zoo inventory",
     "ti_modelzoo_commit": "f272548ef0fe96046f1bf2c3833e040a1ecf8e44",
@@ -33,7 +33,7 @@
         "V1.0.5",
         "V1.0.6"
       ],
-      "tidl": "11_02_17_00",
+      "toolchain_version": "11_02_17_00",
       "compiled_by": "inhand",
       "source": {
         "type": "ti-modelzoo",
@@ -95,7 +95,7 @@
         "V1.0.5",
         "V1.0.6"
       ],
-      "tidl": "11_02_17_00",
+      "toolchain_version": "11_02_17_00",
       "compiled_by": "inhand",
       "source": {
         "type": "ti-modelzoo",
@@ -157,7 +157,7 @@
         "V1.0.5",
         "V1.0.6"
       ],
-      "tidl": "11_02_17_00",
+      "toolchain_version": "11_02_17_00",
       "compiled_by": "inhand",
       "source": {
         "type": "ti-modelzoo",
@@ -219,7 +219,7 @@
         "V1.0.5",
         "V1.0.6"
       ],
-      "tidl": "11_02_17_00",
+      "toolchain_version": "11_02_17_00",
       "compiled_by": "inhand",
       "source": {
         "type": "ti-modelzoo",
@@ -281,7 +281,7 @@
         "V1.0.5",
         "V1.0.6"
       ],
-      "tidl": "11_02_17_00",
+      "toolchain_version": "11_02_17_00",
       "compiled_by": "inhand",
       "source": {
         "type": "ti-modelzoo",
@@ -341,7 +341,7 @@
         "V1.0.5",
         "V1.0.6"
       ],
-      "tidl": "11_02_17_00",
+      "toolchain_version": "11_02_17_00",
       "compiled_by": "inhand",
       "source": {
         "type": "ti-modelzoo",
@@ -403,7 +403,7 @@
         "V1.0.5",
         "V1.0.6"
       ],
-      "tidl": "11_02_17_00",
+      "toolchain_version": "11_02_17_00",
       "compiled_by": "inhand",
       "source": {
         "type": "ti-modelzoo",
@@ -463,7 +463,7 @@
         "V1.0.5",
         "V1.0.6"
       ],
-      "tidl": "11_02_17_00",
+      "toolchain_version": "11_02_17_00",
       "compiled_by": "inhand",
       "source": {
         "type": "ti-modelzoo",
@@ -523,7 +523,7 @@
         "V1.0.5",
         "V1.0.6"
       ],
-      "tidl": "11_02_17_00",
+      "toolchain_version": "11_02_17_00",
       "compiled_by": "inhand",
       "source": {
         "type": "ti-modelzoo",
