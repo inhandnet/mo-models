@@ -99,7 +99,7 @@ Product directories: `products.json` lists the boards; each board keeps its own 
     </tr>
     <tr>
       <td align="left"><code>products/mo62a/models.json</code></td>
-      <td align="left">Machine-readable catalog (schema 2); validated by <code>scripts/validate-catalog.py</code> in CI.</td>
+      <td align="left">Machine-readable catalog (schema 3); validated by <code>scripts/validate-catalog.py</code> in CI.</td>
     </tr>
     <tr>
       <td align="left"><code>scripts/</code></td>
@@ -154,6 +154,12 @@ This repository is licensed under the terms in [LICENSE](LICENSE). Third-party c
 ## Unified website integration
 
 `products/mo62a/models.json` and `products/mo62a/compat/compat.json` own model inventory, source references, compatibility and measured evidence. `pending-hosting`, `inventory`, `tutorial` and `audited-latency` remain distinct. Developer reads a pinned source revision, validates the combined data, and renders the website; this repository has no documentation-site frontend or website deployment.
+
+Each active product has `products/<dir>/models.json` (schema 3) and `products/<dir>/compat/compat.json` (schema 2), developer catalog contract 3. The fields are vendor-neutral so a product on any platform is added by data alone:
+
+- A model names the AI toolchain version it was compiled with in `toolchain_version`, matching the `ai_toolchain.version` in mo-tools. When the catalog publishes a compiled model, `artifact.model_sha256` is its checksum and an audited latency record is checked against it; otherwise against the source model.
+- A compatibility baseline (one per board and image) records `toolchain_version`, the on-board `runtime_version`, and the `host_toolchain` (`version`, `commit`, optional `sdk_baseline`). Vendor stack details the website does not show (firmware directories and archives, vendor runtimes and plugins) go in `vendor_details`.
+- Vendor model-zoo references such as `ti_id` are optional and may be omitted for other platforms.
 
 Run `node scripts/check-catalog.mjs` and `node --test tests/*.test.mjs` with Node 22. `validation/` is exported from a committed developer contract and checked by hash; do not edit it locally. For integrated preview, run developer's `npm run preview -- --source mo-models=/path/to/mo-models`.
 
