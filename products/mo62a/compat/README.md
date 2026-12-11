@@ -5,5 +5,7 @@
 | Board | Image | TIDL | Firmware dir | TI ONNX Runtime | Host toolchain |
 |---|---|---|---|---|---|
 | mo-62a | V1.1.0 | 11_02_17_00 | edgeai/11_1 | 1.23.0 | edgeai-tidl-tools `11_02_17_00` (`d2be720`) |
+| mo-62a | V1.1.1 | 11_02_17_00 | edgeai/11_1 | 1.23.0 | edgeai-tidl-tools `11_02_17_00` (`d2be720`) |
+| mo-62a | V1.1.3 | 11_02_17_00 | edgeai/11_1 | 1.23.0 | edgeai-tidl-tools `11_02_17_00` (`d2be720`) |
 
-The values come from the mo-docs "Version map" audit of a V1.1.0 development board (2026-10-21). They are not a manifest for every later image; add a new row when a new image or TIDL version is validated, and keep the previous row so older artifacts stay traceable.
+The values come from the mo-docs "Version map" audit of a V1.1.0 development board (2026-10-21). The V1.1.1 and V1.1.3 rows were checked on boards running those images; the `source` field of each baseline in `compat.json` says what was read. They are not a manifest for every later image; add a new row when a new image or TIDL version is validated, and keep the previous row so older artifacts stay traceable.
