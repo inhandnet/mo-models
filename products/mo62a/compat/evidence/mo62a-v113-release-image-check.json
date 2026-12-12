@@ -1,0 +1,24 @@
+{
+ "scope": "Static check of the Mo62A V1.1.3 release image (re-released on 2026-12-13 from 5d2bdfc0cb1f837e3a9c76139e01d457f0e446e9, image mo62a-trixie-xfce-V1.1.3.img.xz, SHA-256 192b286652e690b7c37ab734257c032f3ede26c403caf25ca6d68c3293616871) against the V1.1.3-rc6 stack inventory in mo62a-v113-stack-inventory.json",
+ "method": "Release image loop-mounted read-only on a host; SHA-256 of the files named in the inventory; file-by-file comparison (path, type, mode, owner, size, SHA-256) with the first V1.1.3 image (SHA-256 00d10b19272d948b85e33dfa32d6710817c597bdfa19f181c2016bb6bcb003d3, source 1896d93877ed43477a5fc0f35436ef039cef8b38). The image was not booted for this check.",
+ "checked_at": "2026-12-13",
+ "inventory_hashes": {
+  "/opt/ti/edgeai/lib/libonnxruntime.so.1.23.0": "f749c84f2de7bf18696c37659ef320704e1f013f543a1c03b5c17bf48f6a3769",
+  "/usr/lib/firmware/ti-ipc/am62axx/dsp_edgeai_c7x_1_release_strip.out": "2ca70b81e69028cc4b0e08edc5d7bcdca76f67fa39ed66531ca030824837ff57",
+  "/opt/ti/edgeai/lib/libtidl_onnxrt_EP.so.1.0": "bd2d78a92ea037af4cf2d27fe6aecd7be4650f8bd0f61f79cc67d7d28d7786d7",
+  "/opt/ti/edgeai/lib/libtidlrt_EP.so.1.0": "c39b5c5ced418c6ffd7495965abd25501e3cc8d8fc7093b66145e9040e33c7af",
+  "/opt/ti/edgeai/lib/libtidl_tfl_delegate.so.1.0": "b947303ddee9882ceffb9f04ab74830e71a165a936af9d351b0ccc90dd14056b",
+  "/opt/ti/edgeai/lib/libvx_tidl_rt.so.1.0": "9b8ae24fccefc5034b78839c4e6eec963d837cd41db7314fed0715b0e5b2b666",
+  "/opt/ti/edgeai/lib/libtivision_apps.so.11.1.0": "45bc48eee372b38d1fe6216887985f2779c605103de3eba6c920e60c5daf6c4e"
+ },
+ "inventory_hashes_result": "7 of 7 equal in the release image",
+ "compared_paths": [
+  "/opt/ti",
+  "/opt/model_zoo",
+  "/usr/lib/firmware",
+  "/usr/local/lib/python3*",
+  "/usr/lib/python3/dist-packages",
+  "/usr/lib/aarch64-linux-gnu/gstreamer-1.0"
+ ],
+ "compared_paths_result": "No difference from the first V1.1.3 image under these paths. Elsewhere the release image differs in file ownership under /usr/include/edgeai and /usr/share/edgeai-cpp-examples (now root), /etc/mo-62a-release, four rootfs files changed in the source and three rebuilt files with embedded build times."
+}
