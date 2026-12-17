@@ -10,7 +10,7 @@
 | Source SHA-256 | `9000aae99d4677d134c120a0eee0e943f3321238aea9f710c150c55f6d59aae6` |
 | Source license | [1](https://github.com/TexasInstruments/edgeai-tensorlab/blob/f272548ef0fe96046f1bf2c3833e040a1ecf8e44/edgeai-modelzoo/models/vision/detection/coco/edgeai-mmdet/LICENSE) |
 | TI pre-compiled AM68A artifact (upstream reference) | [`ti-artifact-am68a.link`](ti-artifact-am68a.link), 41303732 bytes, not re-tested on Mo68A |
-| Compiled artifact | Not shipped in an image yet; compiled by InHand with TIDL `11_02_17_00`; download hosting: pending-hosting |
+| Compiled artifact | Ships in the image at `/opt/model_zoo/ONR-OD-8220-yolox-s-lite-mmdet-coco-640x640`; compiled by InHand with TIDL `11_02_17_00`; download hosting: pending-hosting |
 | Verification | audited-latency |
 
 Compiled by InHand with TIDL 11_02_17_00 from the TI model-zoo source model; the TI pre-compiled artifact link is an upstream reference and was not re-tested on Mo68A.
@@ -19,8 +19,8 @@ Compiled by InHand with TIDL 11_02_17_00 from the TI model-zoo source model; the
 
 | Mean | Median | P95 | Samples |
 |---|---|---|---|
-| 13.358 ms | 13.236 ms | 13.888 ms | 100 after 5 warm-up calls |
+| 13.298 ms | 13.181 ms | 13.68 ms | 100 after 5 warm-up calls |
 
-Scope: wall-clock synchronous session.run; excludes pre/post-processing and session creation. ONNX Runtime 1.23.0, kernel 6.12.35-vendor-k3-mo68a. Raw record: [`od-8220-c7x.json`](../../benchmarks/results/mo68a-v105-tidl-11_02_17_00/od-8220-c7x.json). Blank input; this is not accuracy or end-to-end video FPS.
+Scope: wall-clock synchronous session.run; excludes pre/post-processing and session creation. ONNX Runtime 1.23.0, kernel 6.12.35-vendor-k3-mo68a. Raw record: [`od-8220-c7x.json`](../../benchmarks/results/mo68a-v110-tidl-11_02_17_00/od-8220-c7x.json). Blank input; this is not accuracy or end-to-end video FPS.
 
 The `.link` files follow the TI edgeai-modelzoo convention: one line with the URL of the file. This repository stores no model binaries.
