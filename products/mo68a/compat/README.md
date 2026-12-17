@@ -5,5 +5,6 @@
 | Board | Image | TIDL | Firmware dir | TI ONNX Runtime | Host toolchain |
 |---|---|---|---|---|---|
 | mo-68a | V1.1.0 | 11_02_17_00 | adas/11_1 | 1.23.0 | edgeai-tidl-tools `11_02_17_00` (`d2be720`) |
+| mo-68a | V1.1.1 | 11_02_17_00 | adas/11_1 | 1.23.0 | edgeai-tidl-tools `11_02_17_00` (`d2be720`) |
 
-The values were read off a Mo 68A running V1.1.0 on 2026-12-07. V1.1.0 is the first image with the preinstalled `/opt/model_zoo`, so it is the only published baseline. They are not a manifest for every later image; add a new row when a new image or TIDL version is validated, and keep the previous row so older artifacts stay traceable.
+The values were read off a Mo 68A running V1.1.0 on 2026-12-07. V1.1.0 is the first image with the preinstalled `/opt/model_zoo`.

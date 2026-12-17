@@ -10,7 +10,7 @@
 | Source SHA-256 | `2562d269cc3e40e6ee1845844a43213ed9010af672b4ae2805b72060e6aca425` |
 | Source license | — |
 | TI pre-compiled AM68A artifact (upstream reference) | [`ti-artifact-am68a.link`](ti-artifact-am68a.link), 41678975 bytes, not re-tested on Mo68A |
-| Compiled artifact | Not shipped in an image yet; compiled by InHand with TIDL `11_02_17_00`; download hosting: pending-hosting |
+| Compiled artifact | Ships in the image at `/opt/model_zoo/ONR-OD-8420-yolox-s-lite-mmdet-widerface-640x640`; compiled by InHand with TIDL `11_02_17_00`; download hosting: pending-hosting |
 | Verification | audited-latency |
 
 Compiled by InHand with TIDL 11_02_17_00 from the TI model-zoo source model; the TI pre-compiled artifact link is an upstream reference and was not re-tested on Mo68A.
@@ -19,8 +19,8 @@ Compiled by InHand with TIDL 11_02_17_00 from the TI model-zoo source model; the
 
 | Mean | Median | P95 | Samples |
 |---|---|---|---|
-| 11.805 ms | 11.688 ms | 12.086 ms | 100 after 5 warm-up calls |
+| 11.825 ms | 11.655 ms | 12.225 ms | 100 after 5 warm-up calls |
 
-Scope: wall-clock synchronous session.run; excludes pre/post-processing and session creation. ONNX Runtime 1.23.0, kernel 6.12.35-vendor-k3-mo68a. Raw record: [`od-8420-c7x.json`](../../benchmarks/results/mo68a-v105-tidl-11_02_17_00/od-8420-c7x.json). Blank input; this is not accuracy or end-to-end video FPS.
+Scope: wall-clock synchronous session.run; excludes pre/post-processing and session creation. ONNX Runtime 1.23.0, kernel 6.12.35-vendor-k3-mo68a. Raw record: [`od-8420-c7x.json`](../../benchmarks/results/mo68a-v110-tidl-11_02_17_00/od-8420-c7x.json). Blank input; this is not accuracy or end-to-end video FPS.
 
 The `.link` files follow the TI edgeai-modelzoo convention: one line with the URL of the file. This repository stores no model binaries.
