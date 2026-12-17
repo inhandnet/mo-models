@@ -13,9 +13,3 @@ One directory per model. Each directory holds a `README.md`, a `source-model.lin
 | [`ONR-SS-8610-deeplabv3lite-mobv2-ade20k32-512x512`](./ONR-SS-8610-deeplabv3lite-mobv2-ade20k32-512x512/) | Semantic segmentation | onnxrt | 512x512 | audited-latency |
 | [`ONR-SS-8690-fpnlite-aspp-regnetx400mf-ade20k32-384x384`](./ONR-SS-8690-fpnlite-aspp-regnetx400mf-ade20k32-384x384/) | Semantic segmentation | onnxrt | 384x384 | audited-latency |
 | [`yolox-tiny-lite-8210-zone-demo`](./yolox-tiny-lite-8210-zone-demo/) | Object detection | onnxrt | 416x416 | tutorial |
-
-Verification values: `audited-latency` = a raw timing record is published under `benchmarks/results/`; `tutorial` = built by the documented tutorial and not shipped in the image.
-
-Three models from TI's AM68A shortlist are not here yet. `TFL-CL-0000-mobileNetV1-mlperf` and `ONR-CL-6360-regNetx-200mf` calibrate against ImageNet-1k, which the build network cannot reach. `TFL-OD-2020-ssdLite-mobDet-DSP-coco-320x320` is compiled and fully offloaded, but the benchmark script reads `.onnx` only, so it has no board timing and no entry until it does.
-
-The bundles were compiled by InHand with TIDL `11_02_17_00` and measured on a Mo68A running firmware V1.1.0. The eight `audited-latency` bundles ship in that image under `/opt/model_zoo`, which is what `artifact.hosting: image` and `artifact.image_path` record. No InHand download server exists yet, so `artifact.status` stays `pending-hosting` and `download_url` is null. The TI pre-compiled artifacts are listed as upstream references and do not load on this TIDL release.

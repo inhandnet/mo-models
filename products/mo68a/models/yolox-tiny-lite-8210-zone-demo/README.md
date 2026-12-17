@@ -9,7 +9,7 @@
 | Source model | [`source-model.link`](source-model.link) → `yolox_tiny_lite_416x416_20220217_model.onnx` (TI model zoo 11_02_00, 20263248 bytes) |
 | Source SHA-256 | `c9d2a3fdb21bed079a74029441d83235ddd910c82f1e7b9de5a2a5998bc3eeca` |
 | Source license | [1](https://github.com/TexasInstruments/edgeai-modelzoo/blob/99f1bd6e434bdde9d26c3b0678ce368e69050ea3/models/vision/detection/coco/edgeai-mmdet/LICENSE) |
-| Compiled artifact | Not shipped in an image yet; compiled by InHand with TIDL `11_02_17_00`; download hosting: pending-hosting |
+| Compiled artifact | Not shipped in an image; compiled by InHand with TIDL `11_02_17_00`; download hosting: pending-hosting |
 | Verification | tutorial |
 
 Mo68A zone-counting tutorial model (mo-docs: Compile your own model / warehouse application). Not part of /opt/model_zoo; the compile scripts live in compile/zone-demo.
