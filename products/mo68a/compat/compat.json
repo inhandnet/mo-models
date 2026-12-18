@@ -48,7 +48,7 @@
         "host_python": "3.10",
         "sdk_baseline": "11.01.00.03"
       },
-      "model_bundles": "models.json entries with images containing V1.1.0",
+      "model_bundles": "models.json entries with images containing V1.1.1",
       "vendor_details": {
         "target_firmware_dir": "adas/11_1",
         "c7x_firmware": "j721s2-c71_0-fw, j721s2-c71_1-fw",
